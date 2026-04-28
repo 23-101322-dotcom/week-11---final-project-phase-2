@@ -1,0 +1,174 @@
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 70px;
+  transition: background 0.4s ease, backdrop-filter 0.4s ease;
+}
+.headerScrolled {
+  background: rgba(174, 147, 106, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 20px rgba(74,55,40,0.08);
+}
+.headerBook {
+  padding: 8px 20px;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 30px;
+  color: rgb(181, 154, 111);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.headerScrolled .headerBook {
+  border-color: var(gold);
+  color: var(dark-brown);
+  background: transparent;
+}
+.headerBook:hover {
+  background: var(gold);
+  border-color: var(gold);
+  color: rgb(255, 255, 255);
+}
+.headerLogo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+.headerLogoCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.3s;
+}
+.headerScrolled .headerLogoCircle {
+  border-color: var(gold);
+}
+.headerLogoLetter {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  color: white;
+  font-weight: 300;
+  line-height: 1;
+}
+.headerScrolled .headerLogoLetter {
+  color: var(dark-brown);
+}
+.headerLogoDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(gold);
+  margin-top: 3px;
+}
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.headerNavLabel {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: rgba(255,255,255,0.85);
+  font-weight: 300;
+  transition: color 0.3s;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.headerScrolled .headerNavLabel {
+  color: var(text-warm);
+}
+.headerNavLabel:hover {
+  color: var(gold);
+}
+.headerDivider {
+  width: 30px;
+  height: 1px;
+  background: rgba(255,255,255,0.4);
+  transition: background 0.3s;
+}
+.headerScrolled .headerDivider {
+  background: rgba(139,107,74,0.3);
+}
+.headerSoundBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: rgba(255,255,255,0.1);
+}
+.headerScrolled .headerSoundBtn {
+  border-color: var(gold);
+  color: var(dark-brown);
+  background: transparent;
+}
+.headerSoundBtn:hover {
+  background: var(gold);
+  border-color: var(gold);
+  color: white;
+}
+.headerHamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+.headerHamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: white;
+  transition: background 0.3s;
+}
+.headerScrolled .headerHamburger span {
+  background: var(dark-brown);
+}
+.headerMobileNav {
+  position: fixed;
+  top: 70px; left: 0; right: 0;
+  background: rgba(250,246,240,0.97);
+  backdrop-filter: blur(20px);
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+  box-shadow: 0 10px 40px rgba(74,55,40,0.1);
+}
+.headerMobileNav a {
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: var(dark-brown);
+  text-transform: uppercase;
+  font-weight: 300;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(201,169,110,0.2);
+}
+@media (max-width: 768px) {
+  .header { padding: 0 20px; }
+  .headerNavLabel, .headerDivider { display: none; }
+  .headerHamburger { display: flex; }
+}
